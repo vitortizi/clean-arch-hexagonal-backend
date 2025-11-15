@@ -25,7 +25,7 @@ Create a `.env` file at the repo root with the required variables:
 
 ```bash
 API_PORT=4000
-JWT_SECRET=uma-chave-segura
+JWT_SECRET=change-me-to-a-strong-secret
 DB_HOST=localhost
 DB_PORT=5432
 DB_DATABASE=archhex
